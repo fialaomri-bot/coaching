@@ -4,236 +4,247 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ליווי אישי | עומרי פיאלה</title>
-<meta name="description" content="מילד רזה למפתח גוף מקצועי. ליווי אישי לבחורים רזים שרוצים לעלות במסה.">
+<meta name="description" content="ליווי אישי לבחורים רזים שרוצים לבנות מסת שריר. עומרי פיאלה, WNBF Pro ופעמיים מר ישראל.">
+<meta property="og:title" content="ליווי אישי | עומרי פיאלה">
+<meta property="og:description" content="ליווי אישי לבחורים רזים שרוצים לבנות מסת שריר.">
+<meta property="og:image" content="https://fialaomri-bot.github.io/coaching/img/stage2.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#0b0b0c; --card:#151517; --line:#26262a; --text:#f4f4f5; --muted:#a1a1aa;
-    --accent:#d4ff3a; --accent-ink:#0b0b0c; --wa:#25d366;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--text);font-family:Heebo,system-ui,sans-serif;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
-  .wrap{max-width:640px;margin:0 auto;padding:0 22px}
-  section{padding:64px 0;border-bottom:1px solid var(--line)}
-  .eyebrow{color:var(--accent);font-weight:700;font-size:14px;letter-spacing:.04em;margin-bottom:14px}
-  h1{font-size:clamp(34px,9vw,52px);line-height:1.12;font-weight:900;margin-bottom:22px}
-  h2{font-size:clamp(26px,7vw,36px);line-height:1.2;font-weight:900;margin-bottom:20px}
-  p{margin-bottom:14px}
-  p:last-child{margin-bottom:0}
-  .muted{color:var(--muted)}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:18px 22px;border-radius:14px;border:0;font:700 19px Heebo,sans-serif;text-decoration:none;cursor:pointer;transition:transform .08s}
-  .btn:active{transform:scale(.98)}
-  .btn-main{background:var(--accent);color:var(--accent-ink)}
-  .btn-wa{background:transparent;color:var(--text);border:1.5px solid var(--line);margin-top:12px}
-  .btn-wa svg{width:22px;height:22px;fill:var(--wa)}
-  .hero{padding-top:56px}
-  .hero .lead{font-size:20px;color:#d4d4d8}
-  .hero .me{margin-top:22px;padding-right:14px;border-right:3px solid var(--accent);font-weight:500}
-  .hero .ctas{margin-top:34px}
-  .titles{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
-  .chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700}
-  .stat{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:24px 0}
-  .stat b{font-size:34px;font-weight:900;line-height:1}
-  .stat .arrow{color:var(--accent);font-size:26px;font-weight:900}
-  .stat small{display:block;color:var(--muted);font-size:13px;font-weight:500}
-  ul.list{list-style:none;display:grid;gap:12px}
-  ul.list li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;gap:12px;align-items:flex-start}
-  ul.list li::before{content:"";flex:0 0 10px;height:10px;margin-top:10px;border-radius:3px;background:var(--accent)}
-  .ba{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
-  .ba figure{background:var(--card);border:1px dashed var(--line);border-radius:14px;aspect-ratio:3/4;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;position:relative}
-  .ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  .ba figcaption{position:relative;background:rgba(0,0,0,.65);width:100%;text-align:center;padding:8px;font-weight:700;font-size:15px}
-  .fit{display:grid;gap:12px}
-  .fit div{border-radius:14px;padding:18px 20px;border:1px solid var(--line);background:var(--card)}
-  .fit .yes{border-color:rgba(212,255,58,.45)}
-  .fit h3{font-size:18px;font-weight:900;margin-bottom:6px}
-  .fit .yes h3{color:var(--accent)}
-  .fit .no h3{color:#f87171}
-  ol.steps{list-style:none;counter-reset:s;display:grid;gap:12px}
-  ol.steps li{counter-increment:s;display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-weight:500}
-  ol.steps li::before{content:counter(s);flex:0 0 38px;height:38px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:900;display:flex;align-items:center;justify-content:center}
-  form{display:grid;gap:16px}
-  label{display:grid;gap:6px;font-weight:700;font-size:16px}
-  input,textarea{width:100%;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--text);font:400 17px Heebo,sans-serif}
-  input:focus,textarea:focus{outline:none;border-color:var(--accent)}
-  textarea{min-height:96px;resize:vertical}
-  .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-  .row3 label{font-size:14px}
-  .err{color:#f87171;font-size:15px;min-height:1em}
-  .done{display:none;text-align:center;background:var(--card);border:1px solid var(--accent);border-radius:16px;padding:28px 20px}
-  .done h3{font-size:24px;font-weight:900;margin-bottom:8px}
-  footer{padding:36px 0 120px;text-align:center;color:var(--muted);font-size:14px}
-  footer a{color:var(--muted)}
-  .sticky{position:fixed;inset:auto 0 0 0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 70%,transparent);transition:opacity .2s,transform .2s}
-  .sticky .btn{max-width:600px;margin:0 auto;display:flex}
-  .sticky.hide{opacity:0;transform:translateY(100%);pointer-events:none}
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0e0f11);--alt:light-dark(#f3f3f1,#17181b);--ink:light-dark(#121212,#f2f2f0);
+  --mute:light-dark(#5a5a5a,#a6a6a6);--line:light-dark(#e2e2de,#2a2b2f);--red:#e0182d;--wa:#1faa52}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,20px)}
+.in{max-width:1080px;margin-inline:auto}
+h1{font-size:clamp(36px,6.2vw,60px);line-height:1.05;font-weight:900;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.4vw,44px);line-height:1.08;font-weight:900;margin-bottom:20px}
+p+p{margin-top:14px}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--mute);margin-top:18px;max-width:34ch}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 26px;border-radius:12px;border:0;font:800 18px Heebo,sans-serif;text-decoration:none;cursor:pointer}
+.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.red{background:var(--red);color:#fff}
+.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.ghost svg{width:22px;height:22px;fill:var(--wa)}
+.ctas{display:grid;gap:12px;margin-top:30px;max-width:420px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr;background:var(--bg)}
+.hero .pic{position:relative;height:58svh;min-height:380px;overflow:hidden;background:#1d2a33}
+.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.hero .txt{padding:34px max(5vw,20px) 52px}
+.creds{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:18px;font-weight:800;font-size:15px}
+.creds span{display:flex;align-items:center;gap:8px}
+.creds span+span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--red)}
+@media(min-width:860px){
+  .hero{grid-template-columns:1fr 1fr;min-height:min(92svh,860px)}
+  .hero .pic{height:auto;order:2}
+  .hero .txt{display:flex;flex-direction:column;justify-content:center;padding:64px max(5vw,40px)}
+}
+
+/* pain */
+.pain{background:var(--ink);color:var(--bg)}
+.pain .in{max-width:760px}
+.pain blockquote{font-size:clamp(26px,3.6vw,38px);font-weight:900;line-height:1.15;margin-bottom:24px}
+.pain blockquote em{font-style:normal;color:var(--red)}
+.pain p{font-size:18px;opacity:.85}
+
+/* about */
+.about .in{display:grid;gap:40px;align-items:center}
+.about .ph{border-radius:16px;overflow:hidden;aspect-ratio:4/5;max-height:640px}
+.about .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.about p{color:var(--mute);max-width:60ch}
+.about p strong{color:var(--ink)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px;border-top:1px solid var(--line);padding-top:24px}
+.nums b{display:block;font-size:clamp(28px,4vw,40px);font-weight:900;line-height:1;color:var(--red)}
+.nums span{font-size:14px;font-weight:700;color:var(--mute)}
+@media(min-width:860px){.about .in{grid-template-columns:5fr 6fr}}
+
+/* offer */
+.offer{background:var(--alt)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:8px}
+.card{background:var(--bg);border-radius:14px;padding:24px 22px}
+.card h3{font-size:20px;font-weight:900;margin-bottom:6px}
+.card p{color:var(--mute);font-size:16px}
+.card i{display:block;width:40px;height:40px;border-radius:10px;background:var(--red);margin-bottom:16px;position:relative}
+.card i svg{position:absolute;inset:9px;width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* fit */
+.fit .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.fit .two div{border:1.5px solid var(--line);border-radius:14px;padding:26px 24px}
+.fit h3{font-size:21px;font-weight:900;margin-bottom:8px;display:flex;align-items:center;gap:10px}
+.fit h3 b{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:16px}
+.fit .y b{background:var(--wa)}.fit .n b{background:var(--red)}
+.fit p{color:var(--mute)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:var(--alt);border-radius:14px;padding:24px 22px}
+.steps li::before{content:counter(s);display:block;font-size:44px;font-weight:900;line-height:1;color:var(--red);margin-bottom:10px}
+.steps h3{font-size:20px;font-weight:900}
+.steps p{color:var(--mute);font-size:16px;margin-top:4px}
+
+/* apply */
+.apply{background:var(--ink);color:var(--bg)}
+.apply .in{max-width:640px}
+.apply .sub{opacity:.75;margin-bottom:28px}
+form{display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,textarea{width:100%;background:transparent;color:inherit;border:1.5px solid color-mix(in srgb,currentColor 25%,transparent);border-radius:10px;padding:14px;font:400 16px Heebo,sans-serif}
+input:focus,textarea:focus{outline:none;border-color:var(--red)}
+textarea{min-height:100px;resize:vertical}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.err{color:#ff6b78;font-weight:700;min-height:1.2em;font-size:15px}
+.apply .ghost{color:inherit;border-color:color-mix(in srgb,currentColor 25%,transparent);margin-top:14px}
+.done{display:none;border:1.5px solid var(--red);border-radius:14px;padding:28px 22px;text-align:center}
+.done h3{font-size:24px;font-weight:900;margin-bottom:6px}
+footer{padding:28px 20px 110px;text-align:center;font-size:14px;color:var(--mute)}
+footer a{color:inherit}
+
+.sticky{position:fixed;inset:auto 0 0 0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 65%,transparent);transition:opacity .2s,transform .2s;z-index:5}
+.sticky .btn{max-width:520px;margin-inline:auto}
+.sticky.hide{opacity:0;transform:translateY(100%);pointer-events:none}
+@media(min-width:860px){.sticky{display:none}footer{padding-bottom:28px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticky{transition:none}}
 </style>
 </head>
 <body>
 
-<section class="hero">
-  <div class="wrap">
-    <div class="eyebrow">ליווי אישי לבחורים רזים</div>
-    <h1>אוכל עד שאתה מפוצץ, ועדיין לא עולה במשקל?</h1>
-    <p class="lead">אתה אוכל כל מה שבא לך, וזה לא משנה כמה. המשקל לא זז, והשריר לא מגיע.</p>
-    <p class="me">אני מכיר את זה. זה התירוץ שאני השתמשתי בו הכי הרבה.</p>
-    <div class="ctas">
-      <a class="btn btn-main" href="#apply">להגשת מועמדות לליווי</a>
-      <a class="btn btn-wa wa-link" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .7.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.2.6.4.1.1.1.7-.2 1.4Z"/></svg>לדבר איתי בוואטסאפ</a>
+<header class="hero">
+  <div class="pic"><img src="img/stage2.jpg" alt="עומרי פיאלה על הבמה באליפות העולם של WNBF" fetchpriority="high"></div>
+  <div class="txt">
+    <div class="creds"><span>WNBF Pro</span><span>פעמיים מר ישראל</span><span>מקום 8 בעולם</span></div>
+    <h1>אוכל הרבה ועדיין לא עולה במשקל?</h1>
+    <p class="lead">ליווי אישי לבחורים רזים שרוצים לבנות מסת שריר, ממי שהיה הילד הכי רזה בשכבה.</p>
+    <div class="ctas" id="top-ctas">
+      <a class="btn red" href="#apply">להגשת מועמדות</a>
+      <a class="btn ghost wa" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .7.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.2.6.4.1.1.1.7-.2 1.4Z"/></svg>שיחה בוואטסאפ</a>
+    </div>
+  </div>
+</header>
+
+<section class="band pain">
+  <div class="in">
+    <blockquote>"לא משנה כמה אני אוכל, <em>אני לא מצליח לעלות.</em>"</blockquote>
+    <p>את המשפט הזה אני שומע כמעט מכל בחור רזה שפונה אליי, ואמרתי אותו בעצמי במשך שנים. אוכלים עד שמתפוצצים, אוכלים מה שבא, והמשקל והשריר נשארים במקום.</p>
+    <p>הבעיה היא לא הגוף שלך. חסרה שיטה.</p>
+  </div>
+</section>
+
+<section class="band about">
+  <div class="in">
+    <div class="ph"><img src="img/stage1.jpg" alt="עומרי פיאלה עם מדליית מר ישראל" loading="lazy"></div>
+    <div>
+      <h2>מילד רזה למפתח גוף מקצועי</h2>
+      <p>הייתי הילד הכי רזה והכי נמוך בשכבה, ובתת משקל רוב חיי. בכיתה ח' התחלתי קליסטניקס, ושם התחלתי להתאמן ברצינות.</p>
+      <p>במשך שנים למדתי, ניסיתי וטעיתי, עד שמצאתי שיטה שעובדת. בעזרתה העליתי <strong>יותר מ-20 ק"ג שריר</strong> ועליתי לבמה: <strong>פעמיים מר ישראל</strong>, <strong>WNBF Pro</strong> ו<strong>מקום שמיני באליפות העולם</strong>.</p>
+      <p>היום אני מלווה בחורים שנמצאים בדיוק איפה שהייתי, עם אותה שיטה, מלוטשת.</p>
+      <div class="nums">
+        <div><b>+20</b><span>ק"ג שריר</span></div>
+        <div><b>×2</b><span>מר ישראל</span></div>
+        <div><b>8</b><span>בעולם</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <div class="eyebrow">מי אני</div>
-    <h2>מילד רזה למפתח גוף מקצועי</h2>
-    <div class="titles">
-      <span class="chip">WNBF Pro</span>
-      <span class="chip">פעמיים מר ישראל</span>
-      <span class="chip">מקום 8 בעולם</span>
-      <span class="chip">מצטיין מחזור וינגייט</span>
-    </div>
-    <p>אני עומרי פיאלה, בן 22.</p>
-    <p>הייתי הילד הכי רזה והכי נמוך בשכבה, ובתת משקל רוב החיים שלי. בכיתה ו' התחלתי לעשות שכיבות סמיכה וכפיפות בטן בחדר, בסוד, כדי שלא יצחקו עליי.</p>
-    <p>בסוף 2018, בכיתה ח', התחלתי קליסתניקס ולקחתי את האימונים ברצינות.</p>
-    <div class="stat">
-      <div><b dir="ltr">&lt;40</b><small>ק"ג בכיתה ח'</small></div>
-      <div class="arrow">←</div>
-      <div><b>70</b><small>ק"ג היום</small></div>
-    </div>
-    <p>עם האימונים הגיע התיאבון. חקרתי ולמדתי, ועברתי כמעט עשור של ניסוי וטעייה עד שמצאתי את הנוסחה שעבדה לי. בעזרתה העליתי יותר מ-20 קילו שריר, והייתי פעמיים מר ישראל ומקום שמיני בעולם.</p>
-    <p>היום אני מאמן בחורים שנמצאים בדיוק במצב שהייתי בו. ליטשתי את השיטה כך שכל אחד מהם יוכל סוף סוף לעלות במשקל ולהגיע לגוף שהוא רוצה.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">מה מקבלים</div>
+<section class="band offer">
+  <div class="in">
     <h2>מה כולל הליווי</h2>
-    <ul class="list">
-      <li>תוכנית אימונים</li>
-      <li>תוכנית תזונה</li>
-      <li>צ'ק-אין פעם בשבוע</li>
-      <li>קשר ישיר איתי בוואטסאפ: אפשר לשלוח הודעה 24/7, ואני עונה בדרך כלל תוך פחות מ-24 שעות</li>
-    </ul>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">תוצאות</div>
-    <h2>הפרויקט הראשון שלי: אח שלי הקטן</h2>
-    <div class="ba">
-      <figure><!-- <img src="before.jpg" alt="לפני"> --><figcaption>לפני</figcaption></figure>
-      <figure><!-- <img src="after.jpg" alt="אחרי"> --><figcaption>אחרי</figcaption></figure>
+    <div class="grid">
+      <div class="card"><i><svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg></i><h3>תוכנית אימונים</h3><p>בנויה אישית לפי הניסיון והמטרה שלך.</p></div>
+      <div class="card"><i><svg viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-16 0ZM9 7c0-2 2-2 2-4M14 7c0-2 2-2 2-4"/></svg></i><h3>תוכנית תזונה</h3><p>מה ובאיזו כמות לאכול כדי שהמשקל באמת יעלה.</p></div>
+      <div class="card"><i><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></i><h3>צ'ק-אין שבועי</h3><p>מעקב אחרי ההתקדמות והתאמות בכל שבוע.</p></div>
+      <div class="card"><i><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.8A8 8 0 1 1 21 12Z"/></svg></i><h3>קשר ישיר איתי</h3><p>בוואטסאפ, לאורך כל הליווי.</p></div>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <div class="eyebrow">למי זה</div>
-    <h2>למי זה מתאים ולמי לא</h2>
-    <div class="fit">
-      <div class="yes"><h3>זה מתאים לך</h3><p>אם אתה מוכן לעשות את העבודה. וכשמשהו לא מסתדר, נמצא ביחד דרך שכן תעשה אותו.</p></div>
-      <div class="no"><h3>זה לא מתאים לך</h3><p>אם במקום לעשות, אתה מביא תירוצים למה אתה לא יכול.</p></div>
+<section class="band fit">
+  <div class="in">
+    <h2>למי זה מתאים</h2>
+    <div class="two">
+      <div class="y"><h3><b>✓</b>מתאים לך</h3><p>אם אתה מוכן לעשות את העבודה, וכשמשהו לא מסתדר, אנחנו מוצאים ביחד דרך.</p></div>
+      <div class="n"><h3><b>✕</b>לא מתאים לך</h3><p>אם אתה מחפש תירוצים למה זה לא יעבוד אצלך.</p></div>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <div class="eyebrow">איך זה עובד</div>
-    <h2>התהליך</h2>
+<section class="band" style="padding-top:0">
+  <div class="in">
+    <h2>איך מתחילים</h2>
     <ol class="steps">
-      <li>ממלאים את הטופס</li>
-      <li>אני מתקשר אליך</li>
-      <li>מתחילים, אפילו כבר יום אחרי השיחה</li>
+      <li><h3>ממלאים טופס קצר</h3><p>כמה שאלות על המצב שלך והמטרה.</p></li>
+      <li><h3>שיחה בטלפון</h3><p>אני מתקשר, מכירים ובודקים התאמה.</p></li>
+      <li><h3>מתחילים</h3><p>אפשר כבר ביום שאחרי השיחה.</p></li>
     </ol>
   </div>
 </section>
 
-<section id="apply">
-  <div class="wrap">
-    <div class="eyebrow">הגשת מועמדות</div>
-    <h2>בוא נתחיל</h2>
-    <p class="muted" style="margin-bottom:24px">ממלאים, ואני חוזר אליך בטלפון.</p>
+<section class="band apply" id="apply">
+  <div class="in">
+    <h2>הגשת מועמדות</h2>
+    <p class="sub">אחרי שתמלא, אחזור אליך בטלפון.</p>
     <form id="f" novalidate>
-      <label>שם<input name="name" autocomplete="name" required></label>
-      <label>טלפון<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+      <label for="name">שם מלא<input id="name" name="name" autocomplete="name" required></label>
+      <label for="phone">טלפון<input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
       <div class="row3">
-        <label>גיל<input name="age" inputmode="numeric" required></label>
-        <label>גובה (ס"מ)<input name="height" inputmode="numeric" required></label>
-        <label>משקל (ק"ג)<input name="weight" inputmode="decimal" required></label>
+        <label for="age">גיל<input id="age" name="age" inputmode="numeric" required></label>
+        <label for="height">גובה (ס"מ)<input id="height" name="height" inputmode="numeric" required></label>
+        <label for="weight">משקל (ק"ג)<input id="weight" name="weight" inputmode="decimal" required></label>
       </div>
-      <label>ניסיון ומטרה<textarea name="goal" placeholder="כמה זמן אתה מתאמן, ולאן אתה רוצה להגיע?" required></textarea></label>
-      <label>מה עצר אותך עד היום?<textarea name="blocker" required></textarea></label>
-      <div class="err" id="err"></div>
-      <button class="btn btn-main" type="submit" id="sb">שליחה</button>
+      <label for="goal">ניסיון ומטרה<textarea id="goal" name="goal" placeholder="כמה זמן אתה מתאמן ולאן אתה רוצה להגיע" required></textarea></label>
+      <label for="blocker">מה עצר אותך עד היום?<textarea id="blocker" name="blocker" required></textarea></label>
+      <div class="err" id="err" role="alert"></div>
+      <button class="btn red" type="submit" id="sb">שליחה</button>
     </form>
-    <div class="done" id="done">
-      <h3>קיבלתי 💪</h3>
-      <p class="muted">אני אתקשר אליך בהקדם.</p>
-    </div>
-    <a class="btn btn-wa wa-link" href="#" style="margin-top:20px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .7.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.2.6.4.1.1.1.7-.2 1.4Z"/></svg>מעדיף לדבר קודם? וואטסאפ</a>
+    <div class="done" id="done"><h3>הפרטים התקבלו</h3><p>אחזור אליך בטלפון בהקדם.</p></div>
+    <a class="btn ghost wa" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .7.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.2.6.4.1.1.1.7-.2 1.4Z"/></svg>שאלה לפני? וואטסאפ</a>
   </div>
 </section>
 
-<footer>
-  <div class="wrap">עומרי פיאלה · <a dir="ltr" href="https://instagram.com/fialatoge">@fialatoge</a></div>
-</footer>
+<footer>עומרי פיאלה · <a dir="ltr" href="https://instagram.com/fialatoge">@fialatoge</a></footer>
 
-<div class="sticky" id="sticky"><a class="btn btn-main" href="#apply">להגשת מועמדות לליווי</a></div>
+<div class="sticky hide" id="sticky"><a class="btn red" href="#apply">להגשת מועמדות</a></div>
 
 <script>
-  // Where answers go: Google Apps Script web app (writes a row to his Sheet + emails him).
+{
+  // Where answers go: Google Apps Script web app (row in his Sheet + email). Empty = send to his WhatsApp.
   const ENDPOINT = "";
   const WA = "972548147844";
-
-  document.querySelectorAll(".wa-link").forEach(a => {
-    a.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent("היי עומרי, הגעתי מהדף של הליווי");
+  for (const a of document.querySelectorAll(".wa")) {
+    a.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent("היי עומרי, יש לי שאלה לגבי הליווי");
     a.target = "_blank"; a.rel = "noopener";
-  });
-
-  const sticky = document.getElementById("sticky");
-  const apply = document.getElementById("apply");
-  const hero = document.querySelector(".hero .ctas");
-  const io = new IntersectionObserver(() => {
-    const r1 = apply.getBoundingClientRect(), r2 = hero.getBoundingClientRect();
-    sticky.classList.toggle("hide", r1.top < innerHeight || r2.bottom > 0);
-  }, {threshold:[0,1]});
-  io.observe(apply); io.observe(hero);
-  addEventListener("scroll", () => {
-    const r1 = apply.getBoundingClientRect(), r2 = hero.getBoundingClientRect();
-    sticky.classList.toggle("hide", r1.top < innerHeight || r2.bottom > 0);
-  }, {passive:true});
+  }
+  const sticky = document.getElementById("sticky"), apply = document.getElementById("apply"), top = document.getElementById("top-ctas");
+  const upd = () => sticky.classList.toggle("hide", top.getBoundingClientRect().bottom > 0 || apply.getBoundingClientRect().top < innerHeight);
+  addEventListener("scroll", upd, {passive:true}); upd();
 
   const f = document.getElementById("f"), err = document.getElementById("err"), sb = document.getElementById("sb");
   f.addEventListener("submit", async e => {
-    e.preventDefault();
-    err.textContent = "";
-    const data = Object.fromEntries(new FormData(f));
-    for (const [k, v] of Object.entries(data)) if (!String(v).trim()) { err.textContent = "צריך למלא את כל השדות"; f.elements[k].focus(); return; }
-    if (String(data.phone).replace(/\D/g, "").length < 9) { err.textContent = "מספר הטלפון לא נראה תקין"; f.elements.phone.focus(); return; }
+    e.preventDefault(); err.textContent = "";
+    const d = Object.fromEntries(new FormData(f));
+    for (const [k, v] of Object.entries(d)) if (!String(v).trim()) { err.textContent = "צריך למלא את כל השדות"; f.elements[k].focus(); return; }
+    if (String(d.phone).replace(/\D/g, "").length < 9) { err.textContent = "מספר הטלפון לא נראה תקין"; f.elements.phone.focus(); return; }
     if (!ENDPOINT) {
-      // No Sheet connected yet: send the answers to his WhatsApp instead.
-      const t = `היי עומרי, אני ${data.name} ואני רוצה ליווי\n${data.age} · ${data.height} ס"מ · ${data.weight} ק"ג\nמטרה: ${data.goal}\nמה עצר אותי: ${data.blocker}`;
+      const t = `היי עומרי, אני ${d.name} ואני רוצה ליווי\n${d.age} · ${d.height} ס"מ · ${d.weight} ק"ג\nמטרה: ${d.goal}\nמה עצר אותי: ${d.blocker}`;
       location.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(t);
       return;
     }
     sb.disabled = true; sb.textContent = "שולח...";
     try {
-      await fetch(ENDPOINT, {method:"POST", mode:"no-cors", headers:{"Content-Type":"text/plain;charset=utf-8"}, body:JSON.stringify(data)});
+      await fetch(ENDPOINT, {method:"POST", mode:"no-cors", headers:{"Content-Type":"text/plain;charset=utf-8"}, body:JSON.stringify(d)});
       f.style.display = "none"; document.getElementById("done").style.display = "block";
     } catch (_) {
-      sb.disabled = false; sb.textContent = "שליחה";
-      err.textContent = "משהו השתבש. אפשר לשלוח לי בוואטסאפ במקום.";
+      sb.disabled = false; sb.textContent = "שליחה"; err.textContent = "משהו השתבש. אפשר לשלוח לי בוואטסאפ.";
     }
   });
+}
 </script>
 </body>
 </html>

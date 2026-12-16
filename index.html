@@ -221,7 +221,7 @@
     if (String(data.phone).replace(/\D/g, "").length < 9) { err.textContent = "מספר הטלפון לא נראה תקין"; f.elements.phone.focus(); return; }
     if (!ENDPOINT) {
       // No Sheet connected yet: send the answers to his WhatsApp instead.
-      const t = `היי עומרי, אני רוצה להגיש מועמדות לליווי\nשם: ${data.name}\nטלפון: ${data.phone}\nגיל: ${data.age} | גובה: ${data.height} | משקל: ${data.weight}\nניסיון ומטרה: ${data.goal}\nמה עצר אותי עד היום: ${data.blocker}`;
+      const t = `היי עומרי, אני ${data.name} ואני רוצה ליווי\n${data.age} · ${data.height} ס"מ · ${data.weight} ק"ג\nמטרה: ${data.goal}\nמה עצר אותי: ${data.blocker}`;
       location.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(t);
       return;
     }

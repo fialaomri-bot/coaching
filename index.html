@@ -2,249 +2,558 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ליווי אישי | עומרי פיאלה</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>עומרי פיאלה | ליווי לבניית מסת שריר</title>
 <meta name="description" content="ליווי אישי לבחורים רזים שרוצים לבנות מסת שריר. עומרי פיאלה, WNBF Pro ופעמיים מר ישראל.">
-<meta property="og:title" content="ליווי אישי | עומרי פיאלה">
-<meta property="og:description" content="ליווי אישי לבחורים רזים שרוצים לבנות מסת שריר.">
-<meta property="og:image" content="https://fialaomri-bot.github.io/coaching/img/stage2.jpg">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:title" content="עומרי פיאלה | ליווי לבניית מסת שריר">
+<meta property="og:description" content="אוכל הרבה ועדיין לא עולה? ליווי אישי לבחורים רזים שרוצים לבנות מסת שריר.">
+<meta property="og:image" content="img/stage2.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0a0a'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23e0182d'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&family=Frank+Ruhl+Libre:wght@500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="media/hero.jpg">
+<script>document.documentElement.classList.add('js')</script>
 <style>
-:root{color-scheme:light dark;
-  --bg:light-dark(#ffffff,#0e0f11);--alt:light-dark(#f3f3f1,#17181b);--ink:light-dark(#121212,#f2f2f0);
-  --mute:light-dark(#5a5a5a,#a6a6a6);--line:light-dark(#e2e2de,#2a2b2f);--red:#e0182d;--wa:#1faa52}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,20px)}
-.in{max-width:1080px;margin-inline:auto}
-h1{font-size:clamp(36px,6.2vw,60px);line-height:1.05;font-weight:900;letter-spacing:-.01em}
-h2{font-size:clamp(30px,4.4vw,44px);line-height:1.08;font-weight:900;margin-bottom:20px}
-p+p{margin-top:14px}
-.lead{font-size:clamp(18px,2vw,21px);color:var(--mute);margin-top:18px;max-width:34ch}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 26px;border-radius:12px;border:0;font:800 18px Heebo,sans-serif;text-decoration:none;cursor:pointer}
-.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.red{background:var(--red);color:#fff}
-.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
-.ghost svg{width:22px;height:22px;fill:var(--wa)}
-.ctas{display:grid;gap:12px;margin-top:30px;max-width:420px}
-
-/* hero */
-.hero{display:grid;grid-template-columns:1fr;background:var(--bg)}
-.hero .pic{position:relative;height:58svh;min-height:380px;overflow:hidden;background:#1d2a33}
-.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
-.hero .txt{padding:34px max(5vw,20px) 52px}
-.creds{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:18px;font-weight:800;font-size:15px}
-.creds span{display:flex;align-items:center;gap:8px}
-.creds span+span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--red)}
-@media(min-width:860px){
-  .hero{grid-template-columns:1fr 1fr;min-height:min(92svh,860px)}
-  .hero .pic{height:auto;order:2}
-  .hero .txt{display:flex;flex-direction:column;justify-content:center;padding:64px max(5vw,40px)}
+html,body{background:#0a0a0a;color:#f3f1ec}
+:root{
+  --bg:#0a0a0a; --fg:243 241 236; --card:#141414; --card2:#1b1b1b;
+  --accent:#e0182d;
+  --muted:rgb(var(--fg)/.62); --faint:rgb(var(--fg)/.4); --line:rgb(var(--fg)/.12);
+  --ease:cubic-bezier(.22,1,.36,1); --ease-state:cubic-bezier(.4,0,.2,1); --spring:cubic-bezier(.34,1.56,.64,1);
+  --gut:20px; --max:1240px;
+  --sans:'Heebo',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  --serif:'Frank Ruhl Libre','Heebo',Georgia,serif;
 }
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
+::selection{background:rgb(224 24 45/.35);color:#fff}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:999px}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+@media (min-width:768px){:root{--gut:48px}}
+.serif{font-family:var(--serif);font-weight:500;color:var(--muted)}
+.label{font-size:13px;font-weight:500;letter-spacing:.06em;color:var(--faint);display:flex;align-items:center;gap:10px;margin:0 0 18px}
+.label::before{content:"";width:28px;height:1px;background:currentColor}
 
-/* pain */
-.pain{background:var(--ink);color:var(--bg)}
-.pain .in{max-width:760px}
-.pain blockquote{font-size:clamp(26px,3.6vw,38px);font-weight:900;line-height:1.15;margin-bottom:24px}
-.pain blockquote em{font-style:normal;color:var(--red)}
-.pain p{font-size:18px;opacity:.85}
+.grain{position:fixed;inset:0;z-index:100;pointer-events:none;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
-/* about */
-.about .in{display:grid;gap:40px;align-items:center}
-.about .ph{border-radius:16px;overflow:hidden;aspect-ratio:4/5;max-height:640px}
-.about .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
-.about p{color:var(--mute);max-width:60ch}
-.about p strong{color:var(--ink)}
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px;border-top:1px solid var(--line);padding-top:24px}
-.nums b{display:block;font-size:clamp(28px,4vw,40px);font-weight:900;line-height:1;color:var(--red)}
-.nums span{font-size:14px;font-weight:700;color:var(--mute)}
-@media(min-width:860px){.about .in{grid-template-columns:5fr 6fr}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:0;cursor:pointer;
+  font:500 16px/1 var(--sans);white-space:nowrap;transition:transform .2s var(--ease-state),background-color .25s var(--ease-state),color .25s,box-shadow .25s}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 24px -8px rgb(224 24 45/.55)}
+.btn-primary:hover{background:#c8122a}
+.btn-primary .arrow{display:grid;place-items:center;width:28px;height:28px;margin-inline-end:-12px;border-radius:50%;background:rgb(255 255 255/.16);transition:transform .3s var(--ease)}
+.btn-primary:hover .arrow{transform:translateX(-3px)}
+.btn-glass{background:rgb(255 255 255/.08);color:#fff;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgb(255 255 255/.14),inset 0 0 0 1px rgb(255 255 255/.08)}
+.btn-glass:hover{background:rgb(255 255 255/.14)}
+.btn-ghost{background:transparent;color:var(--muted);box-shadow:inset 0 0 0 1px var(--line)}
+.btn-ghost:hover{color:#fff;box-shadow:inset 0 0 0 1px rgb(var(--fg)/.3)}
+.btn svg{width:18px;height:18px;flex:none}
 
-/* offer */
-.offer{background:var(--alt)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:8px}
-.card{background:var(--bg);border-radius:14px;padding:24px 22px}
-.card h3{font-size:20px;font-weight:900;margin-bottom:6px}
-.card p{color:var(--mute);font-size:16px}
-.card i{display:block;width:40px;height:40px;border-radius:10px;background:var(--red);margin-bottom:16px;position:relative}
-.card i svg{position:absolute;inset:9px;width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nav{position:fixed;top:0;inset-inline:0;z-index:40;padding:14px var(--gut);display:flex;align-items:center;justify-content:space-between;gap:16px;
+  transition:background-color .3s var(--ease-state)}
+.nav.is-solid{background:rgb(10 10 10/.72);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.brand{display:flex;align-items:baseline;gap:10px;font-weight:700;font-size:18px;letter-spacing:-.01em}
+.brand small{font-size:10.5px;font-weight:500;letter-spacing:.18em;color:var(--faint)}
+.nav-links{display:none;gap:30px;font-size:14.5px;color:rgb(var(--fg)/.75)}
+.nav-links a{position:relative;padding:6px 0}
+.nav-links a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1px;background:#fff;transform:scaleX(0);transform-origin:right;transition:transform .3s var(--ease)}
+.nav-links a:hover{color:#fff}.nav-links a:hover::after{transform:scaleX(1)}
+.nav .btn{min-height:42px;padding:0 20px;font-size:14.5px}
+@media (min-width:900px){.nav-links{display:flex}.nav{padding:22px calc(var(--gut) + 8px)}}
 
-/* fit */
-.fit .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-.fit .two div{border:1.5px solid var(--line);border-radius:14px;padding:26px 24px}
-.fit h3{font-size:21px;font-weight:900;margin-bottom:8px;display:flex;align-items:center;gap:10px}
-.fit h3 b{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:16px}
-.fit .y b{background:var(--wa)}.fit .n b{background:var(--red)}
-.fit p{color:var(--mute)}
+.hero{position:relative;min-height:100vh;min-height:100svh;isolation:isolate;display:flex}
+.hero-media{position:absolute;inset:0;z-index:-1;overflow:hidden;background:#0a0a0a}
+.hero-media video,.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.hero-media video{opacity:0;transform:scale(1.05);transition:opacity 1.2s var(--ease),transform 1.8s var(--ease)}
+.hero-media video.is-ready{opacity:1;transform:none}
+.hero-media::after{content:"";position:absolute;inset:0;pointer-events:none;background:
+  linear-gradient(to bottom,rgb(10 10 10/.6),rgb(10 10 10/0) 22%),
+  linear-gradient(to bottom,rgb(10 10 10/0) 34%,rgb(10 10 10/.7) 58%,rgb(10 10 10/.94) 76%,#0a0a0a 100%)}
+.hero-copy{position:relative;margin-top:auto;width:100%;padding:0 var(--gut) calc(36px + env(safe-area-inset-bottom))}
+@media (max-width:899px){
+  .hero-media{bottom:auto;height:74svh}
+  .hero-media video,.hero-media img{object-position:50% 12%}
+  .hero-media::after{background:
+    linear-gradient(to bottom,rgb(10 10 10/.55),rgb(10 10 10/0) 20%),
+    linear-gradient(to bottom,rgb(10 10 10/0) 50%,rgb(10 10 10/.75) 78%,#0a0a0a 100%)}
+}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;font-weight:500;color:rgb(var(--fg)/.82);margin:0 0 18px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgb(224 24 45/.2)}
+h1{margin:0;font-weight:500;font-size:clamp(46px,7.4vw,108px);line-height:.98;letter-spacing:-.025em}
+h1 .line{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
+h1 .line>span{display:block}
+h1 .serif{letter-spacing:-.01em}
+.hero-sub{margin:22px 0 0;max-width:30rem;font-size:clamp(16.5px,1.35vw,19px);line-height:1.55;color:rgb(var(--fg)/.75);text-shadow:0 2px 18px rgb(0 0 0/.4)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-strip{display:flex;flex-wrap:wrap;gap:6px 18px;margin:34px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);max-width:34rem}
+.hero-strip b{color:#fff;font-weight:500}
+@media (max-width:560px){.hero-ctas .btn{flex:1 1 100%}.hero-strip{font-size:12.5px;gap:4px 14px}}
+@media (min-width:900px){
+  .hero{padding:16px;align-items:stretch}
+  .hero-media{position:relative;inset:auto;z-index:0;order:2;flex:0 0 min(42vw,600px);height:calc(100vh - 32px);height:calc(100svh - 32px);border-radius:28px}
+  .hero-media::after{background:linear-gradient(to bottom,rgb(10 10 10/.25),rgb(10 10 10/0) 25%,rgb(10 10 10/0) 70%,rgb(10 10 10/.45))}
+  .hero-copy{order:1;flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding:0 clamp(24px,4vw,64px) clamp(40px,7vh,80px) clamp(32px,4vw,72px)}
+  .hero-sub{text-shadow:none}
+}
+@media (min-width:900px) and (max-height:720px){h1{font-size:clamp(44px,6vw,84px)}.hero-strip{display:none}}
 
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;list-style:none;counter-reset:s}
-.steps li{counter-increment:s;background:var(--alt);border-radius:14px;padding:24px 22px}
-.steps li::before{content:counter(s);display:block;font-size:44px;font-weight:900;line-height:1;color:var(--red);margin-bottom:10px}
-.steps h3{font-size:20px;font-weight:900}
-.steps p{color:var(--mute);font-size:16px;margin-top:4px}
+.js .in{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease) var(--d,0s),transform .9s var(--ease) var(--d,0s)}
+.js h1 .line>span{transform:translateY(105%);transition:transform 1s var(--ease) var(--d,0s)}
+.loaded .in{opacity:1;transform:none}
+.loaded h1 .line>span{transform:none}
 
-/* apply */
-.apply{background:var(--ink);color:var(--bg)}
-.apply .in{max-width:640px}
-.apply .sub{opacity:.75;margin-bottom:28px}
-form{display:grid;gap:16px}
-label{display:grid;gap:6px;font-weight:700;font-size:15px}
-input,textarea{width:100%;background:transparent;color:inherit;border:1.5px solid color-mix(in srgb,currentColor 25%,transparent);border-radius:10px;padding:14px;font:400 16px Heebo,sans-serif}
-input:focus,textarea:focus{outline:none;border-color:var(--red)}
-textarea{min-height:100px;resize:vertical}
-.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.err{color:#ff6b78;font-weight:700;min-height:1.2em;font-size:15px}
-.apply .ghost{color:inherit;border-color:color-mix(in srgb,currentColor 25%,transparent);margin-top:14px}
-.done{display:none;border:1.5px solid var(--red);border-radius:14px;padding:28px 22px;text-align:center}
-.done h3{font-size:24px;font-weight:900;margin-bottom:6px}
-footer{padding:28px 20px 110px;text-align:center;font-size:14px;color:var(--mute)}
-footer a{color:inherit}
+section{position:relative}
+.sec{padding:clamp(96px,14vw,168px) 0}
+h2{margin:0;font-weight:500;font-size:clamp(34px,4.6vw,64px);line-height:1.04;letter-spacing:-.02em}
+.lede{margin:20px 0 0;max-width:34rem;color:var(--muted);font-size:clamp(16.5px,1.3vw,18.5px)}
 
-.sticky{position:fixed;inset:auto 0 0 0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 65%,transparent);transition:opacity .2s,transform .2s;z-index:5}
-.sticky .btn{max-width:520px;margin-inline:auto}
-.sticky.hide{opacity:0;transform:translateY(100%);pointer-events:none}
-@media(min-width:860px){.sticky{display:none}footer{padding-bottom:28px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticky{transition:none}}
+.pain{padding:clamp(110px,16vw,200px) 0 clamp(80px,10vw,140px)}
+.pain .label{margin-bottom:34px}
+.reveal-text{margin:0;max-width:20em;font-size:clamp(30px,4.6vw,62px);line-height:1.22;font-weight:500;letter-spacing:-.015em;color:#f3f1ec}
+.reveal-text .w{opacity:.15}
+.reveal-text .hl{color:var(--accent)}
+.reveal-text .q{display:block;margin-bottom:.45em;font-family:var(--serif)}
+
+.story-grid{display:grid;gap:44px}
+.story-photo{position:relative;margin:0;border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:var(--card)}
+.story-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;transform:scale(1.06);transition:transform 1.6s var(--ease)}
+.story-photo.is-in img{transform:none}
+.story-photo figcaption{position:absolute;inset-inline-start:16px;bottom:16px;padding:9px 14px;border-radius:999px;font-size:13px;color:#fff;
+  background:rgb(10 10 10/.45);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 0 0 1px rgb(255 255 255/.1)}
+.story-body p{margin:0 0 18px;color:var(--muted);font-size:clamp(16.5px,1.3vw,18.5px);max-width:36rem}
+.story-body p.label{color:var(--faint);font-size:13px;margin-bottom:18px}
+.story-body p strong{color:#fff;font-weight:500}
+.story-body h2{margin-bottom:28px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px;border-top:1px solid var(--line)}
+.stat{padding:22px 0 0;padding-inline-end:12px}
+.stat + .stat{padding-inline-start:18px;border-inline-start:1px solid var(--line)}
+.stat-val{display:block;font-size:clamp(36px,4.4vw,60px);font-weight:300;line-height:1;letter-spacing:-.03em;color:#fff;font-variant-numeric:tabular-nums;text-align:right}
+.stat-label{display:block;margin-top:10px;font-size:13.5px;color:var(--muted);line-height:1.35}
+@media (min-width:900px){.story-grid{grid-template-columns:5fr 6fr;gap:clamp(48px,7vw,110px);align-items:center}}
+
+.offer-head{display:grid;gap:18px;margin-bottom:clamp(40px,6vw,72px)}
+@media (min-width:900px){.offer-head{grid-template-columns:1fr 1fr;align-items:end}.offer-head .lede{margin:0;justify-self:end}}
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:48px 1fr;gap:6px 18px;padding:28px 0;border-bottom:1px solid var(--line)}
+.row-n{font-size:13px;font-weight:500;letter-spacing:.08em;color:var(--faint);padding-top:8px;font-variant-numeric:tabular-nums}
+.row h3{margin:0;font-size:clamp(22px,2.3vw,30px);font-weight:500;letter-spacing:-.015em;line-height:1.2}
+.row p{grid-column:2;margin:0;color:var(--muted);max-width:34rem}
+@media (min-width:900px){.row{grid-template-columns:90px 1fr 1fr;align-items:baseline;padding:34px 0}.row p{grid-column:3}}
+
+.fit{display:grid;gap:16px;margin-top:clamp(40px,6vw,64px)}
+.fit-card{padding:clamp(26px,3.4vw,40px);border-radius:28px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.fit-card h3{display:flex;align-items:center;gap:12px;margin:0 0 12px;font-size:21px;font-weight:500}
+.fit-card p{margin:0;color:var(--muted)}
+.ico{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;flex:none}
+.ico svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.ico-yes{background:#f3f1ec;color:#0a0a0a}
+.ico-no{box-shadow:inset 0 0 0 1px rgb(var(--fg)/.25);color:var(--muted)}
+.fit-card.no{background:transparent}
+@media (min-width:768px){.fit{grid-template-columns:1fr 1fr}}
+
+.steps{list-style:none;margin:clamp(40px,6vw,64px) 0 0;padding:0;display:grid}
+.step{padding:26px 0;border-top:1px solid var(--line)}
+.step-n{font-size:13px;font-weight:500;letter-spacing:.08em;color:var(--accent)}
+.step h3{margin:10px 0 8px;font-size:clamp(21px,2vw,26px);font-weight:500;letter-spacing:-.01em}
+.step p{margin:0;color:var(--muted);max-width:22rem}
+@media (min-width:768px){.steps{grid-template-columns:repeat(3,1fr);gap:28px}}
+
+.apply{padding:clamp(96px,12vw,150px) 0 clamp(96px,12vw,140px)}
+.apply-grid{display:grid;gap:36px}
+.apply-side h2{margin-bottom:6px}
+.apply-photo{display:none}
+@media (min-width:980px){
+  .apply-grid{grid-template-columns:5fr 6fr;gap:clamp(48px,6vw,96px);align-items:stretch}
+  .apply-side{display:flex;flex-direction:column}
+  .apply-photo{display:block;position:relative;margin:40px 0 0;border-radius:28px;overflow:hidden;flex:1;min-height:320px}
+  .apply-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+}
+.form-card{position:relative;padding:clamp(24px,3.6vw,44px);border-radius:28px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line),0 30px 60px -30px rgb(0 0 0/.6)}
+.progress{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:30px;font-size:13px;color:var(--faint)}
+.bar{flex:1;height:3px;border-radius:3px;background:rgb(var(--fg)/.1);overflow:hidden}
+.bar i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:right;transform:scaleX(.25);transition:transform .5s var(--ease)}
+.fstep{display:none;border:0;margin:0;padding:0;min-width:0}
+.fstep.is-active{display:block;animation:stepIn .5s var(--ease)}
+@keyframes stepIn{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+.fstep legend{padding:0;margin-bottom:6px;font-size:clamp(24px,2.4vw,32px);font-weight:500;letter-spacing:-.015em;line-height:1.2}
+.fhint{margin:0 0 26px;color:var(--muted);font-size:15.5px}
+.field{display:block;margin-bottom:14px}
+.field>span{display:block;margin-bottom:8px;font-size:14px;color:rgb(var(--fg)/.78)}
+.input{display:flex;align-items:center;width:100%;min-height:56px;padding:0 18px;border-radius:16px;background:var(--card2);box-shadow:inset 0 0 0 1px var(--line);transition:box-shadow .2s}
+.input:focus-within{box-shadow:inset 0 0 0 1.5px rgb(var(--fg)/.7)}
+.input.err{box-shadow:inset 0 0 0 1.5px var(--accent)}
+.input input,.input textarea{flex:1;min-width:0;border:0;outline:0;background:transparent;font-size:17px;padding:15px 0}
+.input textarea{resize:none;min-height:96px;line-height:1.5}
+.input em{font-style:normal;font-size:14px;color:var(--faint);padding-inline-start:8px}
+.input input[type=tel]{direction:ltr;text-align:right}
+.input input::placeholder,.input textarea::placeholder{color:rgb(var(--fg)/.3)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.trio .input{padding:0 14px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chip{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px;padding:0 18px;border-radius:16px;border:0;cursor:pointer;text-align:start;
+  background:var(--card2);box-shadow:inset 0 0 0 1px var(--line);font-size:16px;transition:background-color .2s,color .2s,box-shadow .2s,transform .15s}
+.chip:hover{box-shadow:inset 0 0 0 1px rgb(var(--fg)/.3)}
+.chip:active{transform:scale(.97)}
+.chip svg{width:0;height:16px;opacity:0;transform:scale(0) rotate(-45deg);fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;
+  transition:width .35s var(--spring),opacity .2s,transform .45s var(--spring)}
+.chip[aria-checked=true]{background:#f3f1ec;color:#0a0a0a;box-shadow:none}
+.chip[aria-checked=true] svg{width:16px;opacity:1;transform:none}
+@media (max-width:420px){.chips{grid-template-columns:1fr}}
+.chips.err .chip{box-shadow:inset 0 0 0 1px var(--accent)}
+.ferr{min-height:22px;margin:4px 0 0;font-size:14px;color:#ff5a6a}
+.factions{display:flex;align-items:center;gap:10px;margin-top:18px}
+.factions .btn-primary{flex:1}
+.factions [hidden]{display:none}
+.fnote{margin:16px 0 0;font-size:13.5px;color:var(--faint);text-align:center}
+.done{display:none;text-align:center;padding:30px 0}
+.done.is-active{display:block;animation:stepIn .5s var(--ease)}
+.done .ico{width:56px;height:56px;margin:0 auto 18px}
+.done h3{margin:0 0 8px;font-size:28px;font-weight:500}
+.done p{margin:0;color:var(--muted)}
+
+footer{padding:40px 0 calc(110px + env(safe-area-inset-bottom));border-top:1px solid var(--line);font-size:14px;color:var(--faint)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a:hover{color:#fff}
+@media (min-width:900px){footer{padding-bottom:40px}}
+
+.sticky{position:fixed;inset-inline:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:45;display:flex;gap:8px;padding:8px;border-radius:999px;
+  background:rgb(20 20 20/.78);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:inset 0 0 0 1px rgb(255 255 255/.08),0 10px 30px rgb(0 0 0/.4);
+  transform:translateY(160%);transition:transform .5s var(--ease)}
+.sticky.is-on{transform:none}
+.sticky .btn{min-height:48px}
+.sticky .btn-primary{flex:1}
+.sticky .wa{width:48px;padding:0;background:rgb(255 255 255/.08);color:#fff}
+@media (min-width:900px){.sticky{display:none}}
+
+.js [data-reveal]{opacity:0;transform:translate3d(0,var(--y,30px),0);transition:opacity .8s var(--ease) var(--d,0s),transform .8s var(--ease) var(--d,0s)}
+.js [data-reveal].is-in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .in,.js [data-reveal],.js h1 .line>span,.hero-media video,.story-photo img{opacity:1!important;transform:none!important;transition:none!important}
+  .reveal-text .w{opacity:1!important}
+  .fstep.is-active,.done.is-active{animation:none}
+}
 </style>
 </head>
 <body>
+<div class="grain" aria-hidden="true"></div>
 
-<header class="hero">
-  <div class="pic"><img src="img/stage2.jpg" alt="עומרי פיאלה על הבמה באליפות העולם של WNBF" fetchpriority="high"></div>
-  <div class="txt">
-    <div class="creds"><span>WNBF Pro</span><span>פעמיים מר ישראל</span><span>מקום 8 בעולם</span></div>
-    <h1>אוכל הרבה ועדיין לא עולה במשקל?</h1>
-    <p class="lead">ליווי אישי לבחורים רזים שרוצים לבנות מסת שריר, ממי שהיה הילד הכי רזה בשכבה.</p>
-    <div class="ctas" id="top-ctas">
-      <a class="btn red" href="#apply">להגשת מועמדות</a>
-      <a class="btn ghost wa" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .7.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.2.6.4.1.1.1.7-.2 1.4Z"/></svg>שיחה בוואטסאפ</a>
-    </div>
-  </div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2.1 12 .1 5.5.1.2 5.4.2 11.9c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.7c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.3z"/></symbol>
+  <symbol id="chk" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="brand in" style="--d:.1s" href="#top">עומרי פיאלה <small class="ltr">WNBF PRO</small></a>
+  <nav class="nav-links in" style="--d:.15s" aria-label="ניווט">
+    <a href="#story">הסיפור</a><a href="#offer">הליווי</a><a href="#how">איך מתחילים</a>
+  </nav>
+  <a class="btn btn-glass in" style="--d:.2s" href="#apply">הגשת מועמדות</a>
 </header>
 
-<section class="band pain">
-  <div class="in">
-    <blockquote>"לא משנה כמה אני אוכל, <em>אני לא מצליח לעלות.</em>"</blockquote>
-    <p>את המשפט הזה אני שומע כמעט מכל בחור רזה שפונה אליי, ואמרתי אותו בעצמי במשך שנים. אוכלים עד שמתפוצצים, אוכלים מה שבא, והמשקל והשריר נשארים במקום.</p>
-    <p>הבעיה היא לא הגוף שלך. חסרה שיטה.</p>
-  </div>
-</section>
+<main id="top">
+  <section class="hero" aria-label="פתיחה">
+    <div class="hero-copy">
+      <p class="eyebrow in" style="--d:.25s"><i></i>ליווי אונליין לבניית מסת שריר</p>
+      <h1>
+        <span class="line"><span style="--d:.4s">אוכל הרבה</span></span>
+        <span class="line"><span class="serif" style="--d:.52s">ועדיין לא עולה?</span></span>
+      </h1>
+      <p class="hero-sub in" style="--d:.7s">ליווי אישי לבחורים רזים שרוצים לבנות מסת שריר, ממי שהיה הילד הכי רזה בשכבה.</p>
+      <div class="hero-ctas in" style="--d:.85s">
+        <a class="btn btn-primary" href="#apply">להגשת מועמדות <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+        <a class="btn btn-glass wa-link" href="#"><svg aria-hidden="true"><use href="#wa"/></svg>שיחה בוואטסאפ</a>
+      </div>
+      <p class="hero-strip in" style="--d:1s"><b class="ltr">WNBF Pro</b><span>פעמיים מר ישראל</span><span>מקום 8 באליפות העולם</span></p>
+    </div>
+    <div class="hero-media">
+      <img src="media/hero.jpg" alt="עומרי באימון גב" width="720" height="1280">
+      <video id="heroVideo" muted loop playsinline preload="auto" poster="media/hero.jpg" aria-hidden="true" data-src="media/hero.mp4"></video>
+    </div>
+  </section>
 
-<section class="band about">
-  <div class="in">
-    <div class="ph"><img src="img/stage1.jpg" alt="עומרי פיאלה עם מדליית מר ישראל" loading="lazy"></div>
-    <div>
-      <h2>מילד רזה למפתח גוף מקצועי</h2>
-      <p>הייתי הילד הכי רזה והכי נמוך בשכבה, ובתת משקל רוב חיי. בכיתה ח' התחלתי קליסטניקס, ושם התחלתי להתאמן ברצינות.</p>
-      <p>במשך שנים למדתי, ניסיתי וטעיתי, עד שמצאתי שיטה שעובדת. בעזרתה העליתי <strong>יותר מ-20 ק"ג שריר</strong> ועליתי לבמה: <strong>פעמיים מר ישראל</strong>, <strong>WNBF Pro</strong> ו<strong>מקום שמיני באליפות העולם</strong>.</p>
-      <p>היום אני מלווה בחורים שנמצאים בדיוק איפה שהייתי, עם אותה שיטה, מלוטשת.</p>
-      <div class="nums">
-        <div><b dir="ltr">+20</b><span>ק"ג שריר</span></div>
-        <div><b dir="ltr">×2</b><span>מר ישראל</span></div>
-        <div><b>8</b><span>בעולם</span></div>
+  <section class="pain" aria-label="הבעיה">
+    <div class="wrap">
+      <p class="label" data-reveal>נשמע מוכר?</p>
+      <p class="reveal-text" id="painText"><span class="q">״לא משנה כמה אני אוכל, אני לא מצליח לעלות.״</span> את המשפט הזה אני שומע מכל בחור רזה, ופעם אמרתי אותו בעצמי. הבעיה היא לא הגוף שלך. <span class="hl">חסרה שיטה.</span></p>
+    </div>
+  </section>
+
+  <section class="sec" id="story" aria-labelledby="story-h" style="padding-top:clamp(40px,6vw,80px)">
+    <div class="wrap story-grid">
+      <figure class="story-photo" data-reveal style="--y:50px">
+        <img src="img/stage1.jpg" alt="עומרי עם מדליית מר ישראל" loading="lazy" width="720" height="960">
+        <figcaption>מר ישראל</figcaption>
+      </figure>
+      <div class="story-body">
+        <p class="label" data-reveal>הסיפור</p>
+        <h2 id="story-h" data-reveal style="--d:.08s">מילד רזה<br><span class="serif">למפתח גוף מקצועי</span></h2>
+        <p data-reveal style="--d:.14s">הייתי הילד הכי רזה והכי נמוך בשכבה. בכיתה ח׳ התחלתי קליסטניקס, ומשם עברו שנים של ניסוי וטעייה עד שהבנתי מה באמת עובד.</p>
+        <p data-reveal style="--d:.2s">בדרך בניתי יותר מ־20 ק״ג שריר, ועליתי על הבמה: <strong>פעמיים מר ישראל, WNBF Pro ומקום שמיני באליפות העולם.</strong></p>
+        <p data-reveal style="--d:.26s">היום אני מלווה בחורים שנמצאים בדיוק איפה שאני הייתי.</p>
+        <div class="stats" data-reveal style="--d:.32s" id="stats">
+          <div class="stat"><span class="stat-val ltr" data-count="20" data-prefix="+">+20</span><span class="stat-label">ק״ג שריר</span></div>
+          <div class="stat"><span class="stat-val ltr" data-count="2" data-prefix="×">×2</span><span class="stat-label">מר ישראל</span></div>
+          <div class="stat"><span class="stat-val ltr" data-count="8">8</span><span class="stat-label">באליפות העולם</span></div>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="band offer">
-  <div class="in">
-    <h2>מה כולל הליווי</h2>
-    <div class="grid">
-      <div class="card"><i><svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg></i><h3>תוכנית אימונים</h3><p>בנויה אישית לפי הניסיון והמטרה שלך.</p></div>
-      <div class="card"><i><svg viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-16 0ZM9 7c0-2 2-2 2-4M14 7c0-2 2-2 2-4"/></svg></i><h3>תוכנית תזונה</h3><p>מה ובאיזו כמות לאכול כדי שהמשקל באמת יעלה.</p></div>
-      <div class="card"><i><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></i><h3>צ'ק-אין שבועי</h3><p>מעקב אחרי ההתקדמות והתאמות בכל שבוע.</p></div>
-      <div class="card"><i><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.8A8 8 0 1 1 21 12Z"/></svg></i><h3>קשר ישיר איתי</h3><p>בוואטסאפ, לאורך כל הליווי.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band fit">
-  <div class="in">
-    <h2>למי זה מתאים</h2>
-    <div class="two">
-      <div class="y"><h3><b>✓</b>מתאים לך</h3><p>אם אתה מוכן לעשות את העבודה, וכשמשהו לא מסתדר, אנחנו מוצאים ביחד דרך.</p></div>
-      <div class="n"><h3><b>✕</b>לא מתאים לך</h3><p>אם אתה מחפש תירוצים למה זה לא יעבוד אצלך.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band" style="padding-top:0">
-  <div class="in">
-    <h2>איך מתחילים</h2>
-    <ol class="steps">
-      <li><h3>ממלאים טופס קצר</h3><p>כמה שאלות על המצב שלך והמטרה.</p></li>
-      <li><h3>שיחה בטלפון</h3><p>אני מתקשר, מכירים ובודקים התאמה.</p></li>
-      <li><h3>מתחילים</h3><p>אפשר כבר ביום שאחרי השיחה.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="band apply" id="apply">
-  <div class="in">
-    <h2>הגשת מועמדות</h2>
-    <p class="sub">אחרי שתמלא, אחזור אליך בטלפון.</p>
-    <form id="f" novalidate>
-      <label for="name">שם מלא<input id="name" name="name" autocomplete="name" required></label>
-      <label for="phone">טלפון<input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
-      <div class="row3">
-        <label for="age">גיל<input id="age" name="age" inputmode="numeric" required></label>
-        <label for="height">גובה (ס"מ)<input id="height" name="height" inputmode="numeric" required></label>
-        <label for="weight">משקל (ק"ג)<input id="weight" name="weight" inputmode="decimal" required></label>
+  <section class="sec" id="offer" aria-labelledby="offer-h">
+    <div class="wrap">
+      <div class="offer-head">
+        <div><p class="label" data-reveal>הליווי</p><h2 id="offer-h" data-reveal style="--d:.08s">מה כולל<br><span class="serif">הליווי</span></h2></div>
+        <p class="lede" data-reveal style="--d:.14s">הכול בנוי סביבך: הגוף, הלו״ז והמטרה שלך. בלי תוכניות מהמדף.</p>
       </div>
-      <label for="goal">ניסיון ומטרה<textarea id="goal" name="goal" placeholder="כמה זמן אתה מתאמן ולאן אתה רוצה להגיע" required></textarea></label>
-      <label for="blocker">מה עצר אותך עד היום?<textarea id="blocker" name="blocker" required></textarea></label>
-      <div class="err" id="err" role="alert"></div>
-      <button class="btn red" type="submit" id="sb">שליחה</button>
-    </form>
-    <div class="done" id="done"><h3>הפרטים התקבלו</h3><p>אחזור אליך בטלפון בהקדם.</p></div>
-    <a class="btn ghost wa" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .7.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.2.6.4.1.1.1.7-.2 1.4Z"/></svg>שאלה לפני? וואטסאפ</a>
+      <ol class="rows">
+        <li class="row" data-reveal><span class="row-n ltr">01</span><h3>תוכנית אימונים</h3><p>בנויה אישית לפי הניסיון והמטרה שלך.</p></li>
+        <li class="row" data-reveal><span class="row-n ltr">02</span><h3>תוכנית תזונה</h3><p>מה ובאיזו כמות לאכול כדי שהמשקל באמת יעלה.</p></li>
+        <li class="row" data-reveal><span class="row-n ltr">03</span><h3>צ׳ק־אין שבועי</h3><p>כל שבוע בודקים יחד את ההתקדמות ומעדכנים את התוכנית.</p></li>
+        <li class="row" data-reveal><span class="row-n ltr">04</span><h3>קשר ישיר איתי</h3><p>בוואטסאפ, לאורך כל הליווי.</p></li>
+      </ol>
+
+      <div class="fit">
+        <div class="fit-card" data-reveal>
+          <h3><span class="ico ico-yes"><svg><use href="#chk"/></svg></span>מתאים לך אם</h3>
+          <p>אתה מוכן לעשות את העבודה. כשמשהו לא מסתדר, אנחנו מוצאים ביחד דרך.</p>
+        </div>
+        <div class="fit-card no" data-reveal style="--d:.1s">
+          <h3><span class="ico ico-no"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></span>לא מתאים לך אם</h3>
+          <p>אתה מחפש תירוצים במקום פתרונות.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="how" aria-labelledby="how-h" style="padding-top:0">
+    <div class="wrap">
+      <p class="label" data-reveal>איך מתחילים</p>
+      <h2 id="how-h" data-reveal style="--d:.08s">שלושה צעדים<br><span class="serif">ומתחילים</span></h2>
+      <ol class="steps" data-stagger>
+        <li class="step" data-reveal><span class="step-n ltr">01</span><h3>ממלאים טופס קצר</h3><p>כמה שאלות עליך ועל המטרה שלך.</p></li>
+        <li class="step" data-reveal><span class="step-n ltr">02</span><h3>שיחה בטלפון</h3><p>אני מתקשר, מכירים, ובודקים שזה מתאים.</p></li>
+        <li class="step" data-reveal><span class="step-n ltr">03</span><h3>מתחילים</h3><p>אפשר כבר ביום שאחרי השיחה.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="apply" id="apply" aria-labelledby="apply-h">
+    <div class="wrap apply-grid">
+      <div class="apply-side">
+        <p class="label" data-reveal>הגשת מועמדות</p>
+        <h2 id="apply-h" data-reveal style="--d:.08s">בוא נבדוק<br><span class="serif">אם זה מתאים</span></h2>
+        <p class="lede" data-reveal style="--d:.14s">ארבע שאלות קצרות. אחרי שתשלח, אני מתקשר אליך.</p>
+        <figure class="apply-photo" data-reveal style="--d:.2s"><img src="img/stage2.jpg" alt="עומרי על הבמה באליפות העולם" loading="lazy"></figure>
+      </div>
+
+      <div class="form-card" data-reveal style="--d:.12s">
+        <form id="applyForm" novalidate>
+          <div class="progress" aria-live="polite"><span id="stepLabel">שלב 1 מתוך 4</span><div class="bar" aria-hidden="true"><i id="barFill"></i></div></div>
+
+          <fieldset class="fstep is-active">
+            <legend>נתחיל בהיכרות</legend>
+            <p class="fhint">כדי שאדע למי אני מתקשר.</p>
+            <label class="field"><span>שם מלא</span><div class="input"><input id="name" name="name" autocomplete="name"></div></label>
+            <label class="field"><span>טלפון</span><div class="input"><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="050-0000000"></div></label>
+          </fieldset>
+
+          <fieldset class="fstep">
+            <legend>כמה נתונים</legend>
+            <p class="fhint">כדי שאבין מאיפה אתה מתחיל.</p>
+            <div class="trio">
+              <label class="field"><span>גיל</span><div class="input"><input id="age" name="age" inputmode="numeric" maxlength="2"></div></label>
+              <label class="field"><span>גובה</span><div class="input"><input id="height" name="height" inputmode="numeric" maxlength="3"><em>ס״מ</em></div></label>
+              <label class="field"><span>משקל</span><div class="input"><input id="weight" name="weight" inputmode="decimal" maxlength="5"><em>ק״ג</em></div></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="fstep">
+            <legend>כמה זמן אתה מתאמן?</legend>
+            <p class="fhint">בחר תשובה אחת.</p>
+            <div class="chips" role="radiogroup" aria-label="ניסיון באימונים" id="expGroup">
+              <button type="button" class="chip" role="radio" aria-checked="false">עוד לא התחלתי<svg aria-hidden="true"><use href="#chk"/></svg></button>
+              <button type="button" class="chip" role="radio" aria-checked="false">פחות משנה<svg aria-hidden="true"><use href="#chk"/></svg></button>
+              <button type="button" class="chip" role="radio" aria-checked="false">שנה עד 3 שנים<svg aria-hidden="true"><use href="#chk"/></svg></button>
+              <button type="button" class="chip" role="radio" aria-checked="false">יותר מ־3 שנים<svg aria-hidden="true"><use href="#chk"/></svg></button>
+            </div>
+          </fieldset>
+
+          <fieldset class="fstep">
+            <legend>המטרה שלך</legend>
+            <p class="fhint">כמה מילים מספיקות.</p>
+            <label class="field"><span>מה אתה רוצה להשיג?</span><div class="input"><textarea id="goal" name="goal" rows="3" placeholder="למשל: לעלות 8 ק״ג שריר עד הקיץ"></textarea></div></label>
+            <label class="field"><span>מה עצר אותך עד עכשיו?</span><div class="input"><textarea id="blocker" name="blocker" rows="3"></textarea></div></label>
+          </fieldset>
+
+          <p class="ferr" id="ferr" role="alert"></p>
+          <div class="factions">
+            <button type="submit" class="btn btn-primary" id="nextBtn">המשך</button>
+            <button type="button" class="btn btn-ghost" id="backBtn" hidden>חזרה</button>
+          </div>
+          <p class="fnote" id="fnote">לוקח פחות מדקה.</p>
+        </form>
+        <div class="done" id="done" role="status">
+          <span class="ico ico-yes"><svg><use href="#chk"/></svg></span>
+          <h3>הפרטים התקבלו</h3>
+          <p>אחזור אליך בטלפון בהקדם.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span class="ltr">2026</span> עומרי פיאלה</span>
+    <a href="https://instagram.com/fialatoge" target="_blank" rel="noopener" class="ltr">@fialatoge</a>
   </div>
-</section>
+</footer>
 
-<footer>עומרי פיאלה · <a dir="ltr" href="https://instagram.com/fialatoge">@fialatoge</a></footer>
-
-<div class="sticky hide" id="sticky"><a class="btn red" href="#apply">להגשת מועמדות</a></div>
+<div class="sticky" id="sticky">
+  <a class="btn btn-primary" href="#apply">להגשת מועמדות</a>
+  <a class="btn wa wa-link" href="#" aria-label="שיחה בוואטסאפ"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+</div>
 
 <script>
-{
-  // Where answers go: Google Apps Script web app (row in his Sheet + email). Empty = send to his WhatsApp.
-  const ENDPOINT = "";
+(() => {
+  const ENDPOINT = "";            // Google Apps Script URL, when ready
   const WA = "972548147844";
-  for (const a of document.querySelectorAll(".wa")) {
-    a.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent("היי עומרי, יש לי שאלה לגבי הליווי");
-    a.target = "_blank"; a.rel = "noopener";
-  }
-  const sticky = document.getElementById("sticky"), apply = document.getElementById("apply"), top = document.getElementById("top-ctas");
-  const upd = () => sticky.classList.toggle("hide", top.getBoundingClientRect().bottom > 0 || apply.getBoundingClientRect().top < innerHeight);
-  addEventListener("scroll", upd, {passive:true}); upd();
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = (s, r = document) => r.querySelector(s);
 
-  const f = document.getElementById("f"), err = document.getElementById("err"), sb = document.getElementById("sb");
-  f.addEventListener("submit", async e => {
-    e.preventDefault(); err.textContent = "";
-    const d = Object.fromEntries(new FormData(f));
-    for (const [k, v] of Object.entries(d)) if (!String(v).trim()) { err.textContent = "צריך למלא את כל השדות"; f.elements[k].focus(); return; }
-    if (String(d.phone).replace(/\D/g, "").length < 9) { err.textContent = "מספר הטלפון לא נראה תקין"; f.elements.phone.focus(); return; }
+  const waHref = "https://wa.me/" + WA + "?text=" + encodeURIComponent("היי עומרי, יש לי שאלה לגבי הליווי");
+  document.querySelectorAll('.wa-link').forEach(a => { a.href = waHref; a.target = "_blank"; a.rel = "noopener"; });
+
+  requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add('loaded')));
+
+  const v = $('#heroVideo');
+  if (v && !reduce) {
+    v.muted = true; v.src = v.dataset.src;
+    v.addEventListener('loadeddata', () => v.classList.add('is-ready'), { once: true });
+    v.play().catch(() => {});
+    new IntersectionObserver(([e]) => e.isIntersecting ? v.play().catch(() => {}) : v.pause()).observe(v);
+  }
+
+  const nav = $('#nav'), sticky = $('#sticky'), apply = $('#apply');
+  let applyVisible = false;
+  function onScroll() {
+    nav.classList.toggle('is-solid', scrollY > 40);
+    sticky.classList.toggle('is-on', scrollY > innerHeight * .6 && !applyVisible);
+  }
+  new IntersectionObserver(([e]) => { applyVisible = e.isIntersecting; onScroll(); }, { threshold: .05 }).observe(apply);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  document.querySelectorAll('[data-stagger]').forEach(g => g.querySelectorAll('[data-reveal]').forEach((el, i) => el.style.setProperty('--d', (i * .12) + 's')));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { threshold: .15, rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+
+  const pt = $('#painText');
+  (function split(node) {
+    [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(t => {
+          if (!t) return;
+          if (/^\s+$/.test(t)) frag.append(t);
+          else { const s = document.createElement('span'); s.className = 'w'; s.textContent = t; frag.append(s); }
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1) split(n);
+    });
+  })(pt);
+  const words = [...pt.querySelectorAll('.w')], N = words.length;
+  let tick = false;
+  function painUpdate() {
+    tick = false;
+    const r = pt.getBoundingClientRect(), vh = innerHeight;
+    const p = reduce ? 1 : Math.min(1, Math.max(0, (0.85 * vh - r.top) / (0.55 * vh + r.height)));
+    words.forEach((w, i) => {
+      const a = i / N - .08, b = i / N + .04;
+      const t = Math.min(1, Math.max(0, (p - a) / (b - a)));
+      w.style.opacity = (.15 + .85 * t).toFixed(3);
+    });
+  }
+  addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(painUpdate); } }, { passive: true });
+  addEventListener('resize', painUpdate); painUpdate();
+
+  const stats = $('#stats');
+  if (!reduce) new IntersectionObserver(([e], o) => {
+    if (!e.isIntersecting) return; o.disconnect();
+    stats.querySelectorAll('[data-count]').forEach((el, i) => {
+      const to = +el.dataset.count, pre = el.dataset.prefix || '', dur = 1500 + i * 120;
+      el.textContent = pre + 0;
+      setTimeout(() => { const t0 = performance.now(); requestAnimationFrame(function f(now) {
+        const t = Math.min(1, (now - t0) / dur); el.textContent = pre + Math.round(to * (1 - Math.pow(1 - t, 3)));
+        if (t < 1) requestAnimationFrame(f); }); }, 400 + i * 120);
+    });
+  }, { threshold: .4 }).observe(stats);
+
+  const form = $('#applyForm'), steps = [...form.querySelectorAll('.fstep')], total = steps.length;
+  const next = $('#nextBtn'), back = $('#backBtn'), err = $('#ferr'), label = $('#stepLabel'), bar = $('#barFill'), note = $('#fnote');
+  const chips = [...form.querySelectorAll('.chip')];
+  let cur = 0, exp = '';
+  chips.forEach(c => c.addEventListener('click', () => {
+    chips.forEach(x => x.setAttribute('aria-checked', String(x === c)));
+    exp = c.textContent.trim(); $('#expGroup').classList.remove('err'); err.textContent = '';
+  }));
+  form.querySelectorAll('input,textarea').forEach(el => el.addEventListener('input', () => { el.closest('.input').classList.remove('err'); err.textContent = ''; }));
+  ['age', 'height'].forEach(id => $('#' + id).addEventListener('input', e => e.target.value = e.target.value.replace(/\D/g, '')));
+  $('#weight').addEventListener('input', e => e.target.value = e.target.value.replace(/[^\d.]/g, ''));
+
+  function show(i) {
+    steps[cur].classList.remove('is-active');
+    cur = i; steps[cur].classList.add('is-active');
+    label.textContent = `שלב ${cur + 1} מתוך ${total}`;
+    bar.style.transform = `scaleX(${(cur + 1) / total})`;
+    back.hidden = cur === 0;
+    next.textContent = cur === total - 1 ? 'שליחה בוואטסאפ' : 'המשך';
+    note.textContent = cur === total - 1 ? 'בלחיצה ייפתח וואטסאפ עם התשובות שלך. נשאר רק לשלוח.' : 'לוקח פחות מדקה.';
+    err.textContent = '';
+    const f = steps[cur].querySelector('input,textarea,.chip');
+    if (f && matchMedia('(hover:hover)').matches) f.focus({ preventScroll: true });
+  }
+  function bad(el, msg) { el.closest('.input').classList.add('err'); err.textContent = msg; el.focus(); return false; }
+  function valid() {
+    const s = cur + 1, val = id => $('#' + id).value.trim();
+    if (s === 1) {
+      if (val('name').length < 2) return bad($('#name'), 'מה השם שלך?');
+      if (val('phone').replace(/\D/g, '').length < 9) return bad($('#phone'), 'צריך מספר טלפון תקין.');
+    }
+    if (s === 2) for (const id of ['age', 'height', 'weight']) if (!val(id)) return bad($('#' + id), 'חסר נתון אחד.');
+    if (s === 3 && !exp) { $('#expGroup').classList.add('err'); err.textContent = 'בחר אחת מהאפשרויות.'; return false; }
+    if (s === 4) {
+      if (!val('goal')) return bad($('#goal'), 'מה המטרה שלך?');
+      if (!val('blocker')) return bad($('#blocker'), 'מה עצר אותך עד עכשיו?');
+    }
+    return true;
+  }
+  back.addEventListener('click', () => show(cur - 1));
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!valid()) return;
+    if (cur < total - 1) return show(cur + 1);
+    const d = Object.fromEntries(['name', 'phone', 'age', 'height', 'weight', 'goal', 'blocker'].map(k => [k, $('#' + k).value.trim()]));
+    d.experience = exp;
     if (!ENDPOINT) {
-      const t = `היי עומרי, אני ${d.name} ואני רוצה ליווי\n${d.age} · ${d.height} ס"מ · ${d.weight} ק"ג\nמטרה: ${d.goal}\nמה עצר אותי: ${d.blocker}`;
+      const t = `היי עומרי, מילאתי את הטופס באתר.\n\nשם: ${d.name}\nגיל ${d.age} · גובה ${d.height} · משקל ${d.weight}\nמתאמן: ${d.experience}\nמטרה: ${d.goal}\nמה עצר אותי: ${d.blocker}`;
       location.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(t);
       return;
     }
-    sb.disabled = true; sb.textContent = "שולח...";
-    try {
-      await fetch(ENDPOINT, {method:"POST", mode:"no-cors", headers:{"Content-Type":"text/plain;charset=utf-8"}, body:JSON.stringify(d)});
-      f.style.display = "none"; document.getElementById("done").style.display = "block";
-    } catch (_) {
-      sb.disabled = false; sb.textContent = "שליחה"; err.textContent = "משהו השתבש. אפשר לשלוח לי בוואטסאפ.";
-    }
+    next.disabled = true;
+    fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(d) })
+      .finally(() => { form.style.display = 'none'; $('#done').classList.add('is-active'); });
   });
-}
+})();
 </script>
 </body>
 </html>
